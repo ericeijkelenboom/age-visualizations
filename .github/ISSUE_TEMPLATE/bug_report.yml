@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a bug to help us improve
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Steps, sample inputs (age/expectancy), logs, screenshots.
+      placeholder: |
+        1. Go to ...
+        2. Set age ... expectancy ...
+        3. Choose visualization ...
+        4. See error ...
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: commit SHA or app version
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues
+          required: true
+
